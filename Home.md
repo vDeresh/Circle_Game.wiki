@@ -8,6 +8,11 @@ You can control your character with W, A, S, D or with the arrows
 - After restarting the game, a blank screen appears
 
 ---
+# Special modes
+### Oneshot
+- No matter what difficulty you choose, you only have 1 HP
+
+---
 
 # Plans
 
