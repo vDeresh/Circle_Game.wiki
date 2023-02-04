@@ -7,39 +7,39 @@ You can control your character with W, A, S, D or with the arrows
 # Difficulty levels
 
 ### Easy
-- Player speed: 600px/s
+- Player speed: 600px/s[*](https://github.com/vDeresh/Circle_Game/wiki/Home/#footnotes)
 - Player health: 10 HP
-- Bullets speed: 360px/s
+- Bullets speed: 360px/s[*](https://github.com/vDeresh/Circle_Game/wiki/Home/#footnotes)
 - Max bullets count: 16
 
 ### Medium
-- Player speed: 600px/s
+- Player speed: 600px/s[*](https://github.com/vDeresh/Circle_Game/wiki/Home/#footnotes)
 - Player health: 10 HP
-- Bullets speed: 480px/s
+- Bullets speed: 480px/s[*](https://github.com/vDeresh/Circle_Game/wiki/Home/#footnotes)
 - Max bullets count: 16
 
 ### Hard
-- Player speed: 600px/s
+- Player speed: 600px/s[*](https://github.com/vDeresh/Circle_Game/wiki/Home/#footnotes)
 - Player health: 5 HP
-- Bullets speed: 720px/s
+- Bullets speed: 720px/s[*](https://github.com/vDeresh/Circle_Game/wiki/Home/#footnotes)
 - Max bullets count: 20
 
 ### Very hard
-- Player speed: 600px/s
+- Player speed: 600px/s[*](https://github.com/vDeresh/Circle_Game/wiki/Home/#footnotes)
 - Player health: 5 HP
-- Bullets speed: 960px/s
+- Bullets speed: 960px/s[*](https://github.com/vDeresh/Circle_Game/wiki/Home/#footnotes)
 - Max bullets count: 20
 
 ### Extreme
-- Player speed: 600px/s
+- Player speed: 600px/s[*](https://github.com/vDeresh/Circle_Game/wiki/Home/#footnotes)
 - Player health: 5 HP
-- Bullets speed: 960px/s
+- Bullets speed: 960px/s[*](https://github.com/vDeresh/Circle_Game/wiki/Home/#footnotes)
 - Max bullets count: 24
 
 ### Insane
-- Player speed: 960px/s
+- Player speed: 960px/s[*](https://github.com/vDeresh/Circle_Game/wiki/Home/#footnotes)
 - Player health: 2 HP
-- Bullets speed: 1200px/s
+- Bullets speed: 1200px/s[*](https://github.com/vDeresh/Circle_Game/wiki/Home/#footnotes)
 - Max bullets count: 24
 
 # Special modes
@@ -47,6 +47,7 @@ You can control your character with W, A, S, D or with the arrows
 - No matter what difficulty you choose, you only have 1 HP
 
 # Powerups
+### Colored bullets that appear randomly and give specific benefits
 
 ### Heart
 - A chance to restore one heart
@@ -77,3 +78,6 @@ You can control your character with W, A, S, D or with the arrows
 ## Other version plans
 - Multiplayer
 - Customizable game window size
+
+# Footnotes
+\* Speeds are based on 1920x1080 screens (px/s means pixels per second)
