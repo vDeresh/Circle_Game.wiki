@@ -46,6 +46,14 @@ You can control your character with W, A, S, D or with the arrows
 ### Oneshot
 - No matter what difficulty you choose, you only have 1 HP
 
+# Powerups
+
+### Heart
+- A chance to restore one heart
+
+### Clear surface
+- Deletes all visible bullets
+
 ---
 
 # Updates
