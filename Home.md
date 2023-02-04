@@ -53,18 +53,24 @@ You can control your character with W, A, S, D or with the arrows
 
 ---
 
-# Plans
+# Updates
 
-## Version 1.1 coming soon!
-- Heart icons instead of HP numeric display
-- Customizable game window size
+## Version 1.1
+- Bugs fix
+- Game config menu update
+- Few other improvements
 
-## Version 1.2 plans
-- Soundtrack
+## Version 1.2
+- Bugs fix
 - Sound effects
+- Heart icons instead of HP numeric display
 
-## Version 1.3 plans
+## Version 1.3
+- Bugs fixed
+- More sound effects
 - Powerups
+- By default, the selected difficulty level is based on the last game played (including optional one-shot mode)
 
 ## Other version plans
 - Multiplayer
+- Customizable game window size
