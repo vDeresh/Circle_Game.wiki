@@ -4,11 +4,6 @@ You can control your character with W, A, S, D or with the arrows
 
 ---
 
-# Known issues
-- After restarting the game, a blank screen appears
-
----
-
 # Difficulty levels
 
 ### Easy
