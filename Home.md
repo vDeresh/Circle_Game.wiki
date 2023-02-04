@@ -79,5 +79,7 @@ You can control your character with W, A, S, D or with the arrows
 - Multiplayer
 - Customizable game window size
 
-# Footnotes
-\* Speeds are based on 1920x1080 screens (px/s means pixels per second)
+---
+
+### _Footnotes_
+\* _Speeds are based on 1920x1080 screens (px/s means pixels per second)_
