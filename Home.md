@@ -7,39 +7,39 @@ You can control your character with W, A, S, D or with the arrows
 # Difficulty levels
 
 ### Easy
-- Player speed: 600px/s[*](https://github.com/vDeresh/Circle_Game/wiki/Home/#footnotes)
+- Player speed: 600px/s[*](https://github.com/vDeresh/Circle_Game/wiki#footnotes)
 - Player health: 10 HP
-- Bullets speed: 360px/s[*](https://github.com/vDeresh/Circle_Game/wiki/Home/#footnotes)
+- Bullets speed: 360px/s[*](https://github.com/vDeresh/Circle_Game/wiki/#footnotes)
 - Max bullets count: 16
 
 ### Medium
-- Player speed: 600px/s[*](https://github.com/vDeresh/Circle_Game/wiki/Home/#footnotes)
+- Player speed: 600px/s[*](https://github.com/vDeresh/Circle_Game/wiki/#footnotes)
 - Player health: 10 HP
-- Bullets speed: 480px/s[*](https://github.com/vDeresh/Circle_Game/wiki/Home/#footnotes)
+- Bullets speed: 480px/s[*](https://github.com/vDeresh/Circle_Game/wiki/#footnotes)
 - Max bullets count: 16
 
 ### Hard
-- Player speed: 600px/s[*](https://github.com/vDeresh/Circle_Game/wiki/Home/#footnotes)
+- Player speed: 600px/s[*](https://github.com/vDeresh/Circle_Game/wiki/#footnotes)
 - Player health: 5 HP
-- Bullets speed: 720px/s[*](https://github.com/vDeresh/Circle_Game/wiki/Home/#footnotes)
+- Bullets speed: 720px/s[*](https://github.com/vDeresh/Circle_Game/wiki/#footnotes)
 - Max bullets count: 20
 
 ### Very hard
-- Player speed: 600px/s[*](https://github.com/vDeresh/Circle_Game/wiki/Home/#footnotes)
+- Player speed: 600px/s[*](https://github.com/vDeresh/Circle_Game/wiki/#footnotes)
 - Player health: 5 HP
-- Bullets speed: 960px/s[*](https://github.com/vDeresh/Circle_Game/wiki/Home/#footnotes)
+- Bullets speed: 960px/s[*](https://github.com/vDeresh/Circle_Game/wiki/#footnotes)
 - Max bullets count: 20
 
 ### Extreme
-- Player speed: 600px/s[*](https://github.com/vDeresh/Circle_Game/wiki/Home/#footnotes)
+- Player speed: 600px/s[*](https://github.com/vDeresh/Circle_Game/wiki/#footnotes)
 - Player health: 5 HP
-- Bullets speed: 960px/s[*](https://github.com/vDeresh/Circle_Game/wiki/Home/#footnotes)
+- Bullets speed: 960px/s[*](https://github.com/vDeresh/Circle_Game/wiki/#footnotes)
 - Max bullets count: 24
 
 ### Insane
-- Player speed: 960px/s[*](https://github.com/vDeresh/Circle_Game/wiki/Home/#footnotes)
+- Player speed: 960px/s[*](https://github.com/vDeresh/Circle_Game/wiki/#footnotes)
 - Player health: 2 HP
-- Bullets speed: 1200px/s[*](https://github.com/vDeresh/Circle_Game/wiki/Home/#footnotes)
+- Bullets speed: 1200px/s[*](https://github.com/vDeresh/Circle_Game/wiki/#footnotes)
 - Max bullets count: 24
 
 # Special modes
